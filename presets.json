@@ -1,1 +1,1054 @@
-{"app":"label-print","v":1,"presets":[{"name":"тест","w":45,"h":40,"gap":2,"els":[{"type":"text","text":"тестовый пресет\nдолжен появляться \nна всех устройствах","x":8,"y":8,"size":32,"font":"Arial","bold":true,"italic":false}]},{"name":"тест 2","w":45,"h":40,"gap":2,"els":[{"type":"text","text":"тестовый пресет 2\nдолжен появляться \nна всех устройствах","x":7,"y":8,"size":32,"font":"Arial","bold":true,"italic":false}]}]}
+{
+ "app": "label-print",
+ "v": 1,
+ "presets": [
+  {
+   "name": "Грибной крем-суп",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "ГРИБНОЙ КРЕМ-СУП",
+     "x": 45,
+     "y": 73,
+     "size": 25,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Состав: шампиньоны, картофель, лук,\nчеснок, бульон из индейки, кокосовое\nмолоко, тимьян, соль, перец",
+     "x": 28,
+     "y": 122,
+     "size": 17,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.2
+    },
+    {
+     "type": "text",
+     "text": "300 грамм",
+     "x": 106,
+     "y": 201,
+     "size": 32,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления: 16.11.2026",
+     "x": 58,
+     "y": 243,
+     "size": 18,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -18 -3 мес",
+     "x": 94,
+     "y": 282,
+     "size": 19,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Шакшука",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "ШАКШУКА",
+     "x": 46,
+     "y": 51,
+     "size": 46,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Состав: томаты, болгарский перец,\nлук, томатная паста, зира, копченая\nпаприка, сухой чеснок, перец, соль.",
+     "x": 18,
+     "y": 117,
+     "size": 19,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "left",
+     "lh": 1.22
+    },
+    {
+     "type": "text",
+     "text": "Масса 300 гр",
+     "x": 124,
+     "y": 219,
+     "size": 19,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Изготовлен 10.11.2026\nГоден при -18 -3 мес",
+     "x": 81,
+     "y": 255,
+     "size": 19,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "left",
+     "lh": 1.14
+    }
+   ]
+  },
+  {
+   "name": "Запеканка творожная",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "ЗАПЕКАНКА\nТВОРОЖНАЯ",
+     "x": 66,
+     "y": 16,
+     "size": 34,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.38
+    },
+    {
+     "type": "text",
+     "text": "Состав: творог 5%, желток куриного\nяйца, рисовая мука, кокосовое\nмолоко, сироп топинамбура,\nвишня, ванилин",
+     "x": 30,
+     "y": 102,
+     "size": 18,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.23
+    },
+    {
+     "type": "text",
+     "text": "Масса 300 гр",
+     "x": 95,
+     "y": 191,
+     "size": 29,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления : 16.11.2026",
+     "x": 35,
+     "y": 229,
+     "size": 21,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -18-3 мес",
+     "x": 88,
+     "y": 259,
+     "size": 21,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Запеканка творожная с вишней",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "ЗАПЕКАНКА\nТВОРОЖНАЯ",
+     "x": 93,
+     "y": 18,
+     "size": 26,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.35
+    },
+    {
+     "type": "text",
+     "text": "с вишней",
+     "x": 118,
+     "y": 79,
+     "size": 29,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Состав: творог 5%, желток куриного\nяйца, рисовая мука, кокосовое\nмолоко, сироп топинамбура,\nвишня, ванилин",
+     "x": 38,
+     "y": 119,
+     "size": 17,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.24
+    },
+    {
+     "type": "text",
+     "text": "Масса 330 гр",
+     "x": 130,
+     "y": 229,
+     "size": 17,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления : 16.11.2026",
+     "x": 49,
+     "y": 254,
+     "size": 19,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -18-3 мес",
+     "x": 101,
+     "y": 281,
+     "size": 18,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Митболы",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "МИТБОЛЫ",
+     "x": 76,
+     "y": 45,
+     "size": 38,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Состав: филе индейки, лук,\nкабачок, имбирь свежий, соевый\nсоус, кунжутное масло\nсухой чеснок, соль, перец",
+     "x": 20,
+     "y": 94,
+     "size": 21,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.26
+    },
+    {
+     "type": "text",
+     "text": "Масса: 500 гр",
+     "x": 115,
+     "y": 202,
+     "size": 21,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления: 18.11.2026",
+     "x": 52,
+     "y": 237,
+     "size": 19,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -18-3 мес",
+     "x": 97,
+     "y": 265,
+     "size": 19,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Сырники курага-лимонный крем-чиз",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "СЫРНИКИ",
+     "x": 86,
+     "y": 42,
+     "size": 35,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "курага-лимонный крем-чиз",
+     "x": 35,
+     "y": 94,
+     "size": 23,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Состав: творог 5%, сироп топинамбура,\nкурага, желток, рисовая мука,\nтворожный сыр, сок и цедра\nлимона, кокосовое молоко, ванилин",
+     "x": 42,
+     "y": 130,
+     "size": 15,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.28
+    },
+    {
+     "type": "text",
+     "text": "Масса 500 гр",
+     "x": 127,
+     "y": 219,
+     "size": 18,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления: 08.11.2026",
+     "x": 45,
+     "y": 249,
+     "size": 20,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -18 -3 мес",
+     "x": 90,
+     "y": 275,
+     "size": 20,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Рубленые котлеты",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "РУБЛЕНЫЕ КОТЛЕТЫ",
+     "x": 34,
+     "y": 74,
+     "size": 26,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Состав: филе грудки индейки, белок\nкуриного яйца, мука пшеничная\nцельнозерновая, сухой чеснок, укроп\nсвежий, паприка, соль, перец",
+     "x": 42,
+     "y": 137,
+     "size": 16,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.19
+    },
+    {
+     "type": "text",
+     "text": "Масса : 100 гр",
+     "x": 129,
+     "y": 230,
+     "size": 16,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления: 11.11.2026",
+     "x": 52,
+     "y": 253,
+     "size": 19,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -18 до 3 мес",
+     "x": 91,
+     "y": 280,
+     "size": 18,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Котлеты с моцареллой",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "КОТЛЕТЫ\nС МОЦАРЕЛЛОЙ",
+     "x": 35,
+     "y": 10,
+     "size": 34,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.34
+    },
+    {
+     "type": "text",
+     "text": "Состав: филе грудки индейки, лук,\nкабачок, яйцо, моцарелла, ц/з\nпшеничная мука, ц/з рисовая мука,\nсухой чеснок, паприка, перец, соль",
+     "x": 31,
+     "y": 109,
+     "size": 18,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "left",
+     "lh": 1.23
+    },
+    {
+     "type": "text",
+     "text": "Масса 600 гр",
+     "x": 121,
+     "y": 211,
+     "size": 20,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления : 18.11.2026",
+     "x": 42,
+     "y": 243,
+     "size": 20,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -18-3 месяца",
+     "x": 71,
+     "y": 269,
+     "size": 21,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Соус песто",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "СОУС ПЕСТО",
+     "x": 72,
+     "y": 69,
+     "size": 32,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Состав: базилик свежий, масло\nавокадо, неактивные пищевые дрожжи,\nкешью, сок лимона, соль",
+     "x": 23,
+     "y": 130,
+     "size": 17,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.36
+    },
+    {
+     "type": "text",
+     "text": "150 грамм",
+     "x": 125,
+     "y": 204,
+     "size": 24,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления: 02.11.2026",
+     "x": 52,
+     "y": 249,
+     "size": 19,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -4-10 сут, при -18 3 мес",
+     "x": 46,
+     "y": 283,
+     "size": 18,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Тыквенный крем-суп",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "ТЫКВЕННЫЙ КРЕМ-СУП",
+     "x": 46,
+     "y": 53,
+     "size": 21,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Состав: тыква, батат, морковь,\nлук, томаты, чеснок,\nкуркума, карри, зира, паприка,\nорегано, перец, соль.",
+     "x": 66,
+     "y": 100,
+     "size": 16,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.2
+    },
+    {
+     "type": "text",
+     "text": "300 грамм",
+     "x": 125,
+     "y": 180,
+     "size": 24,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления: 05.11.2026",
+     "x": 52,
+     "y": 218,
+     "size": 19,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -18 -3 мес",
+     "x": 99,
+     "y": 251,
+     "size": 18,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Гнёзда с жульеном",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "ГНЕЗДА\nС ЖУЛЬЕНОМ",
+     "x": 59,
+     "y": 58,
+     "size": 34,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.34
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления 18.11.2026",
+     "x": 35,
+     "y": 201,
+     "size": 22,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Вяленые томаты",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "ВЯЛЕНЫЕ ТОМАТЫ",
+     "x": 44,
+     "y": 92,
+     "size": 27,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Состав: томаты, масло авокадо,\nсухой чеснок, орегано",
+     "x": 44,
+     "y": 158,
+     "size": 18,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.29
+    },
+    {
+     "type": "text",
+     "text": "250 грамм",
+     "x": 111,
+     "y": 205,
+     "size": 30,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления 11.11.2026",
+     "x": 49,
+     "y": 260,
+     "size": 20,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Бульон из индейки",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "БУЛЬОН ИЗ ИНДЕЙКИ",
+     "x": 46,
+     "y": 109,
+     "size": 24,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "250 грамм",
+     "x": 92,
+     "y": 155,
+     "size": 38,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления : 15.11.2026",
+     "x": 35,
+     "y": 256,
+     "size": 21,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Галета яблоко-корица",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "ГАЛЕТА\nяблоко-корица",
+     "x": 75,
+     "y": 81,
+     "size": 31,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.21
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления 16.11.2026",
+     "x": 15,
+     "y": 183,
+     "size": 25,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Блины жульен",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "БЛИНЫ\nЖУЛЬЕН",
+     "x": 98,
+     "y": 9,
+     "size": 37,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.32
+    },
+    {
+     "type": "text",
+     "text": "Состав: мука ц/з пшеничная, мука ц/з\nрисовая, кокосовое молоко, яйцо,\nвода, шампиньоны, филе индейки,\nлук, сливки, сыр твердый, соль, перец",
+     "x": 23,
+     "y": 106,
+     "size": 17,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "left",
+     "lh": 1.24
+    },
+    {
+     "type": "text",
+     "text": "Масса 500 грамм",
+     "x": 107,
+     "y": 196,
+     "size": 19,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления 19.11.2026\nГоден при -18 -3 мес",
+     "x": 68,
+     "y": 243,
+     "size": 17,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.13
+    }
+   ]
+  },
+  {
+   "name": "Блины творог",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "БЛИНЫ\nТВОРОГ",
+     "x": 108,
+     "y": 20,
+     "size": 35,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.3
+    },
+    {
+     "type": "text",
+     "text": "Состав: ц/з пшеничная мука, ц/з рисовая\nмука, кокосовое молоко, яйцо, вода, масло\nавокадо, творог, творожный сыр,\nсироп топинамбура, соль",
+     "x": 9,
+     "y": 117,
+     "size": 17,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.18
+    },
+    {
+     "type": "text",
+     "text": "Масса 500 грамм",
+     "x": 99,
+     "y": 205,
+     "size": 21,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления: 19.11.2026",
+     "x": 38,
+     "y": 257,
+     "size": 21,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -18-3 мес",
+     "x": 88,
+     "y": 283,
+     "size": 21,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  },
+  {
+   "name": "Вафли сырно-творожные",
+   "w": 45,
+   "h": 40,
+   "gap": 2,
+   "els": [
+    {
+     "type": "text",
+     "text": "ВАФЛИ\nСЫРНО-ТВОРОЖНЫЕ",
+     "x": 36,
+     "y": 22,
+     "size": 26,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.32
+    },
+    {
+     "type": "text",
+     "text": "Состав: творог, мука рисовая ц/з,\nяйцо куриное, сыр твердый, сметана,\nразрыхлитель, соль",
+     "x": 15,
+     "y": 106,
+     "size": 19,
+     "font": "Arial",
+     "bold": false,
+     "italic": false,
+     "al": "center",
+     "lh": 1.22
+    },
+    {
+     "type": "text",
+     "text": "Масса 150 гр",
+     "x": 121,
+     "y": 179,
+     "size": 20,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Дата изготовления 23.11.2026",
+     "x": 15,
+     "y": 212,
+     "size": 25,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    },
+    {
+     "type": "text",
+     "text": "Годен при -18 -3 месяца",
+     "x": 74,
+     "y": 246,
+     "size": 20,
+     "font": "Times New Roman",
+     "bold": true,
+     "italic": false,
+     "al": "center",
+     "lh": 1.15
+    }
+   ]
+  }
+ ]
+}
