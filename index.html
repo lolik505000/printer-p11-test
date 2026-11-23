@@ -46,6 +46,10 @@ canvas{display:block;background:#fff;box-shadow:0 0 0 1px #0004,0 6px 18px #0003
 .pr span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
 .pr button{padding:2px 8px;min-height:30px}
 small{opacity:.7}
+.dlg{position:fixed;inset:0;z-index:100;background:#0008;display:flex;align-items:center;justify-content:center;padding:16px}
+.dbox{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:14px;max-width:360px;width:100%;display:flex;flex-direction:column;gap:10px}
+.dbox p{margin:0}
+.dbox .row button{flex:1}
 h3{display:flex;justify-content:space-between;align-items:center}
 h3 button{padding:0 8px;min-height:28px}
 pre{margin:0;max-height:110px;overflow:auto;font-size:11px;white-space:pre-wrap}
@@ -110,6 +114,25 @@ const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const rep=(k,v)=>k[0]==='_'?undefined:v;
 const log=t=>{const l=$('#lg');l.textContent+=t+'\n';l.scrollTop=l.scrollHeight};
 const st=t=>$('#st').textContent=t;
+
+/* Свои окна вместо confirm/prompt: браузер может отключить встроенные окна для страницы, и тогда кнопки «молчат» */
+function dlg(msg,ok,input){
+  return new Promise(res=>{
+    const o=document.createElement('div');o.className='dlg';
+    o.innerHTML='<div class="dbox"><p></p><div class="row"><button class="no">Отмена</button><button class="p ok"></button></div></div>';
+    o.querySelector('p').textContent=msg;
+    const okb=o.querySelector('.ok'),no=o.querySelector('.no');okb.textContent=ok||'OK';
+    let inp=null;
+    if(input!==undefined){inp=document.createElement('input');inp.type='text';inp.value=input;o.querySelector('p').after(inp)}
+    const done=v=>{o.remove();res(v)};
+    okb.onclick=()=>done(inp?inp.value:true);
+    no.onclick=()=>done(inp?null:false);
+    o.onclick=ev=>{if(ev.target===o)no.click()};
+    o.onkeydown=ev=>{if(ev.key==='Escape')no.click();else if(ev.key==='Enter'&&inp)okb.click()};
+    document.body.appendChild(o);(inp||okb).focus();
+  });
+}
+const askYes=(m,ok)=>dlg(m,ok),askText=(m,v='')=>dlg(m,'Сохранить',v);
 
 /* Хранилище: позже его можно заменить на сервер, остальной код не изменится */
 const Store={
@@ -327,7 +350,7 @@ function props(){
   p.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>aln(e,b.dataset.a));
 }
 const del=()=>{S.els.splice(S.sel,1);S.sel=-1;commit();draw();props()};
-const delAsk=()=>{if(S.sel>=0&&confirm('Удалить этот элемент?'))del()};
+const delAsk=async()=>{if(S.sel>=0&&await askYes('Удалить этот элемент?','Удалить'))del()};
 tr.onclick=delAsk;
 
 /* ---------- мышь и касания ---------- */
@@ -477,7 +500,7 @@ document.addEventListener('drop',ev=>{
   const[x,y]=pos(ev),ins=x>=0&&y>=0&&x<=DW()&&y<=DH();
   fs.forEach(f=>addImg(f,ins?x:null,ins?y:null));
 });
-const typing=()=>/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName);
+const typing=()=>/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)||!!document.querySelector('.dlg');
 let pn=0;
 document.addEventListener('copy',ev=>{
   if(typing()||S.sel<0)return;
@@ -608,11 +631,11 @@ function listP(){
   });
   P.forEach((p,i)=>l.appendChild(row(p,[['Открыть',()=>openP(p)],['✕',()=>delLoc(i),'Удалить']])));
 }
-function delLoc(i){
-  if(confirm('Удалить пресет «'+P[i].name+'»?')){P.splice(i,1);saveP();listP()}
+async function delLoc(i){
+  if(await askYes('Удалить пресет «'+P[i].name+'»?','Удалить')){P.splice(i,1);saveP();listP()}
 }
-function delNet(p){
-  if(!confirm('Убрать пресет «'+p.name+'» из общих? У всех он пропадёт после того, как ты загрузишь новый файл (кнопка «Файл для сети»).'))return;
+async function delNet(p){
+  if(!await askYes('Убрать пресет «'+p.name+'» из общих? У всех он пропадёт после того, как ты загрузишь новый файл (кнопка «Файл для сети»).','Убрать'))return;
   RM.push(p.name);Store.set('lp_rm',RM);listP();
   ns('Пресет будет убран. Нажми «Файл для сети» и загрузи файл на GitHub.');
 }
@@ -640,11 +663,11 @@ async function saveFile(arr){
   setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 }
 
-$('#ps').onclick=()=>{
+$('#ps').onclick=async()=>{
   stopEdit();
-  const name=(prompt('Название пресета:')||'').trim();if(!name)return;
+  const name=((await askText('Название пресета:'))||'').trim();if(!name)return;
   const p={name,w:S.w,h:S.h,gap:S.gap,els:JSON.parse(JSON.stringify(S.els,rep))},i=P.findIndex(x=>x.name===name);
-  if(i>=0){if(!confirm('Пресет с таким именем есть. Заменить?'))return;P[i]=p}else P.push(p);
+  if(i>=0){if(!await askYes('Пресет с таким именем есть. Заменить?','Заменить'))return;P[i]=p}else P.push(p);
   saveP();listP();
 };
 $('#pr').onclick=()=>netLoad(true);
